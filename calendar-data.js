@@ -1,5 +1,5 @@
 // GENERIERT von scripts/generate-calendar.py – nicht von Hand editieren!
-// Quellen: Registry in README.md (18 Quellen) + calendar-extra.json (Stand 2026-12-03)
+// Quellen: Registry in README.md (18 Quellen) + calendar-extra.json (Stand 2026-12-04)
 const CALENDAR_EVENTS = [
   { d: "2026-10-30", t: "17:00 - 21:30", title: "Gruselhausen – Halloween-Event", venue: "Oskarshausen (Freital)", cost: "Ticket Vorverkauf (Ticketshop online)", note: "30./31.10. 17–21:30 Uhr · Feuershow, Escape Rooms, Mutproben, Kostüm- & Kürbisschnitz-Wettbewerb · ganze Familie: Erschrecker-freie Zone für Jüngere, Gefängnis der Dämonen ab 14 J. · 3 € günstiger am 30.10. · Tickets streng limitiert (nur Vorverkauf) · Burgker Str. 39, 01705 Freital", url: "https://www.oskarshausen.de/events/halloween-gruselhausen/", cat: "umkreis" },
   { d: "2026-10-31", t: "17:00 - 21:30", title: "Gruselhausen – Halloween-Event", venue: "Oskarshausen (Freital)", cost: "Ticket Vorverkauf (Ticketshop online)", note: "30./31.10. 17–21:30 Uhr · Feuershow, Escape Rooms, Mutproben, Kostüm- & Kürbisschnitz-Wettbewerb · ganze Familie: Erschrecker-freie Zone für Jüngere, Gefängnis der Dämonen ab 14 J. · Burgker Str. 39, 01705 Freital", url: "https://www.oskarshausen.de/events/halloween-gruselhausen/", cat: "umkreis" },
@@ -303,5 +303,7 @@ const CALENDAR_EVENTS = [
   { d: "2027-02-16", t: "09:00", title: "Herr Eichhorn und der erste Schnee", venue: "tjg. Theater Junge Generation", cost: "4–16 €", note: "Tickets: tjg-dresden.de", url: "https://www.tjg-dresden.de/spielplan/", cat: "theater" },
   { d: "2027-02-16", t: "09:00", title: "Lotta aus der Krachmacherstraße", venue: "tjg. Theater Junge Generation", cost: "4–16 €", note: "Tickets: tjg-dresden.de", url: "https://www.tjg-dresden.de/spielplan/", cat: "theater" },
   { d: "2027-02-16", t: "10:00", title: "Frau Holle", venue: "Puppentheater Alte Feuerwache", cost: "Karten: puppentheater-vollmann.de", note: "Puppentheater für die ganze Familie, Pillnitz", url: "https://www.puppentheater-vollmann.de/spielplan.html", cat: "theater" },
+  { d: "2027-02-17", t: "09:00", title: "Der blaue Tiger", venue: "tjg. Theater Junge Generation", cost: "4–16 €", note: "Tickets: tjg-dresden.de", url: "https://www.tjg-dresden.de/spielplan/", cat: "theater" },
+  { d: "2027-02-17", t: "09:00", title: "Herr Eichhorn und der erste Schnee", venue: "tjg. Theater Junge Generation", cost: "4–16 €", note: "Tickets: tjg-dresden.de", url: "https://www.tjg-dresden.de/spielplan/", cat: "theater" },
   { d: "2027-02-22", t: "16:30", title: "Bilderbuchkino für Kinder ab 3 J. (letzter Montag im Monat)", venue: "bibo · Bibliothek Pieschen", cost: "frei", note: "Bürgerstr. 63 · ohne Anm.", url: "https://www.bibo-dresden.de/de/veranstaltungen/kinderveranstaltungen/Vorlesenachmittage.php", cat: "bibo" }
 ];
