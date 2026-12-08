@@ -622,6 +622,26 @@
       "cat": "umkreis"
     },
     {
+      "d": "2027-01-16",
+      "t": "10:00 - 17:00",
+      "title": "Spielemesse der Zukunft (Oskars Aktions-Wochenende)",
+      "venue": "Oskarshausen (Freital)",
+      "cost": "Eintritt frei",
+      "note": "16./17.1.2027 · Spiele-Entwicklung von DDR-Klassikern bis zu neuesten Trends, zum Ausprobieren · Burgker Str. 39, 01705 Freital",
+      "url": "https://www.oskarshausen.de/events/",
+      "cat": "umkreis"
+    },
+    {
+      "d": "2027-01-17",
+      "t": "10:00 - 17:00",
+      "title": "Spielemesse der Zukunft (Oskars Aktions-Wochenende, letzter Tag)",
+      "venue": "Oskarshausen (Freital)",
+      "cost": "Eintritt frei",
+      "note": "16./17.1.2027 · Spiele-Entwicklung von DDR-Klassikern bis zu neuesten Trends, zum Ausprobieren · Burgker Str. 39, 01705 Freital",
+      "url": "https://www.oskarshausen.de/events/",
+      "cat": "umkreis"
+    },
+    {
       "d": "2027-01-19",
       "t": "16:00 - 16:45",
       "title": "Bilderbuchkino (Dienstag im Monat)",
