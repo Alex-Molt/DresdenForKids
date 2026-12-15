@@ -1,5 +1,5 @@
 {
-  "$note": "Stand 2026-12-02: bibo-Quelle wieder lesbar (HTTP 200) → reguläre Vorlese-/Bilderbuchkino-Termine 12/2026–02/2027 ergänzt (Laubegast, Strehlen, Johannstadt, Neustadt, Cotta, Cossebaude, Pieschen, ZB; Duplikate zu bestehenden Detail-Events weggelassen). Oskarshausen geprüft: Schaudrechseln listet nur Termine 2026 (18./21.11.), 2027 noch nicht veröffentlicht; Tagesbesucher wegen Weihnachtsevents erst ab 27.12. wieder 9–18 Uhr; Frühstück am Sonn-/Feiertag = Routine, kein Event. Ältere Notes: Express-Polarreise 05./12./19.12. nur Vorverkauf; Neujahrsbrunch 03.01. limitierte Tickets; Eisenbahn-Wochenende 8.–10.1., Kreativ- & Handwerksmarkt 23./24.1.2027; Tanztee/Kreativabende = Erwachsenen-Routine, nicht aufgenommen.",
+  "$note": "Stand 2026-12-15: bibo-Detailseite neu geparst (kinderveranstaltungen.php zeigt jetzt Detail-Links) → +12 neue Termine 12/2026–02/2027 (ZB Advent-Abschluss, Gorbitz Familiensamstage 1/2–2/27, ZB Panflöten-Workshops, ZB Aut kino 21.1. statt 27.1., Blasewitz Spielenachmittag 22.1., Prohlis/ZB 6.2.). Strehlen 21.12. offiziell 'Laßt uns froh und munter sein' 15–18 Uhr. Osterbasteln 16.3./Wortbilder 17.4. außerhalb Fenster. Oskarshausen 12/15 gegengecheckt: Detailseiten bestätigen 16./17.1. Spielemesse, 23./24.1. Kreativmarkt, 8.–10.1. Eisenbahn, 3.1. Brunch (Teaser '15.&16./22.&23.' = veraltet); Schaudrechseln 2027 unveröffentlicht; Tanztee 9.3. = Erwachsenen-Routine. Ältere Notes: Express-Polarreise 05./12./19.12. nur Vorverkauf; Neujahrsbrunch limitierte Tickets; Frühstück am Sonn-/Feiertag = Routine.",
   "events": [
     {
       "d": "2026-10-30",
@@ -523,11 +523,11 @@
     },
     {
       "d": "2026-12-21",
-      "t": "16:00 - 18:00",
-      "title": "Weihnachtsgeschichten mit den BeeBots",
+      "t": "15:00 - 18:00",
+      "title": "Laßt uns froh und munter sein (Weihnachtsnachmittag mit BeeBots)",
       "venue": "bibo · Bibliothek Strehlen",
       "cost": "frei",
-      "note": "ab 4 J., Erzählraum e. V. + Bee-Bot-Roboter zum Weitererzählen · Otto-Dix-Ring 61 · Anm.: strehlen@bibo-dresden.de",
+      "note": "ab 4 J., Medienpädagogin + Bee-Bot-Roboter, Erzählraum e. V., Vorlesepatin · Otto-Dix-Ring 61 · Anm.: strehlen@bibo-dresden.de",
       "url": "https://www.bibo-dresden.de/de/events-kids/strehlen/20261221_Strehlen_Weihnachten.php",
       "cat": "bibo"
     },
@@ -692,13 +692,13 @@
       "cat": "bibo"
     },
     {
-      "d": "2027-01-27",
-      "t": "16:00",
-      "title": "Bilderbuchkino: Autokino für Kinder (Lesedrachen)",
+      "d": "2027-01-21",
+      "t": "16:00 - 16:30",
+      "title": "Bilderbuchkino: Autokino für Kinder",
       "venue": "bibo · Zentralbibliothek im Kulturpalast",
       "cost": "frei",
-      "note": "ab 3 J., Kinderbibliothek 1. OG, ca. 30–40 min · Schloßstr. 2 · ohne Anm.",
-      "url": "https://www.bibo-dresden.de/de/veranstaltungen/kinderveranstaltungen/Vorlesenachmittage.php",
+      "note": "ab 4 J., Bilderbuchkino 'Die unglaubliche Geschichte vom verrücktesten, riesigsten Mitmach-Mobil der Welt', Bobbycars/Dreiräder mitbringen erlaubt, Kooperation Verkehrsmuseum · Veranstaltungsraum 1. OG, Schloßstr. 2 · ohne Anm.",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/20270127_ZB_Autokino.php",
       "cat": "bibo"
     },
     {
@@ -749,6 +749,116 @@
       "cost": "frei",
       "note": "Bürgerstr. 63 · ohne Anm.",
       "url": "https://www.bibo-dresden.de/de/veranstaltungen/kinderveranstaltungen/Vorlesenachmittage.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2026-12-23",
+      "t": "17:00 - 18:00",
+      "title": "Verschollen zwischen Zimt und Stollen (Figurentheater Susi Claus)",
+      "venue": "bibo · Zentralbibliothek im Kulturpalast",
+      "cost": "frei",
+      "note": "ab 4 J., weihnachtliches Figurentheater mit Musik, ca. 60 min, letztes Türchen 'Advent im Palast' · Foyer 2. OG, Schloßstr. 2 · ohne Anm.",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/20261223_ZB_Susi-Claus.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-01-09",
+      "t": "11:00 - 11:45",
+      "title": "Familiensamstag: Wunsch-Werkstatt (Clownerie, Madame Ciboulette)",
+      "venue": "bibo · Bibliothek Gorbitz",
+      "cost": "frei",
+      "note": "für Familien und Kinder ab 4 J., Wünsche fürs neue Jahr sammeln + basteln · Merianplatz 4 · Anm.: gorbitz@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/gorbitz/20270109_Gorbitz_Familiensamstag_Ciboulette.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-01-22",
+      "t": "15:00 - 18:00",
+      "title": "Spielenachmittag: neue Spiele ausprobieren",
+      "venue": "bibo · Bibliothek Blasewitz",
+      "cost": "frei",
+      "note": "für die ganze Familie, neue Spiele der Bibliothek an Stationen zum Ausprobieren · Tolkewitzer Str. 8 · ohne Anm.",
+      "url": "https://www.bibo-dresden.de/de/events-kids/blasewitz/20270122_Blasewitz_Familiennachmittag.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-01-23",
+      "t": "11:00 - 11:45",
+      "title": "Familiensamstag: Papierblumen (Workshop mit Bela Álvarez)",
+      "venue": "bibo · Bibliothek Gorbitz",
+      "cost": "frei",
+      "note": "für Familien und Kinder ab 4 J., farbenfrohe Blumen aus Papier, Schere, Leim · Merianplatz 4 · Anm.: gorbitz@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/gorbitz/20270123_Gorbitz_Familiensamstag_Bela-Alvarez.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-01-30",
+      "t": "11:00 - 12:00",
+      "title": "Kinderhospiztag: Musikalische Vorlesestunde",
+      "venue": "bibo · Zentralbibliothek im Kulturpalast",
+      "cost": "frei",
+      "note": "für Kinder, Familien und alle Interessierten, Vorlesestunde mit Musik (AKHD-Kooperation, Schauspieler Thomas Kressmann) · Lounge Kinderbibliothek 1. OG, Schloßstr. 2 · ohne Anm.",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/20270130_ZB_Vorlesestunde_Kinderhospiztag.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-06",
+      "t": "10:00 - 11:00",
+      "title": "Familiensamstag mit Puppenspiel: \"Die Gänsemagd\"",
+      "venue": "bibo · Bibliothek Prohlis",
+      "cost": "frei",
+      "note": "ab 4 J., Theatermanufaktur Bianka Heuser · Prohliser Allee 10 · Anm.: prohlis@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/prohlis/20270206_Prohlis_FS_Heuser_Gaensemagd.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-06",
+      "t": "10:30 - 12:00",
+      "title": "Kinderbuchbühne: \"Die drei Räuber\" (Das Weite Theater)",
+      "venue": "bibo · Zentralbibliothek im Kulturpalast",
+      "cost": "frei",
+      "note": "für Kinder ab 4 J., Puppenspiel nach Tomi Ungerer · Veranstaltungsraum 1. OG, Schloßstr. 2 · Anm.: zentralbibliothek@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/kinderbuchbuehne/20260207_ZB_KBB_Drei-Raeuber.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-13",
+      "t": "11:00 - 11:45",
+      "title": "Familiensamstag: Zirkus on the Road (Clownerie, Madame Ciboulette)",
+      "venue": "bibo · Bibliothek Gorbitz",
+      "cost": "frei",
+      "note": "für Familien und Kinder ab 4 J., kleines Zirkusabenteuer für die ganze Familie · Merianplatz 4 · Anm.: gorbitz@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/gorbitz/20270213_Gorbitz_Familiensamstag_Ciboulette-2.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-20",
+      "t": "10:30 - 12:30",
+      "title": "Familienworkshop: Pan-Flöte bauen (Johannes Probst)",
+      "venue": "bibo · Zentralbibliothek im Kulturpalast",
+      "cost": "frei",
+      "note": "für Kinder, die mit einer Säge umgehen können (elterliche Begleitung Pflicht), Pan-Flöte aus Knöterich, Stimm-App hilfreich · Kunstbereich 1. OG, Schloßstr. 2 · begrenzte Plätze, Anm. mit Teilnehmerzahl: zentralbibliothek@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/20270220_ZB_FamilienWS_Panfloete.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-22",
+      "t": "15:00 - 17:00",
+      "title": "Familienworkshop: Pan-Flöte bauen (2. Kurs)",
+      "venue": "bibo · Zentralbibliothek im Kulturpalast",
+      "cost": "frei",
+      "note": "Zweit-Workshop für Kinder, die mit einer Säge umgehen können (elterliche Begleitung Pflicht) · Kunstbereich 1. OG, Schloßstr. 2 · begrenzte Plätze, Anm. mit Teilnehmerzahl: zentralbibliothek@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/zb/20270220_ZB_FamilienWS_Panfloete_401970.php",
+      "cat": "bibo"
+    },
+    {
+      "d": "2027-02-27",
+      "t": "11:00 - 11:45",
+      "title": "Familiensamstag: Cyanotopie (Fotodruck in Blau, Bela Álvarez)",
+      "venue": "bibo · Bibliothek Gorbitz",
+      "cost": "frei",
+      "note": "für Familien und Kinder ab 4 J., einfache Fotodrucktechnik, Kompositionen in Blau · Merianplatz 4 · Anm.: gorbitz@bibo-dresden.de",
+      "url": "https://www.bibo-dresden.de/de/events-kids/gorbitz/20270227_Gorbitz_Familiensamstag_Bela-Alvarez-2.php",
       "cat": "bibo"
     }
   ]

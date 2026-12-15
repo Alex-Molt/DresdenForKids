@@ -201,7 +201,8 @@ def p_muehle(src):
     raw, final = raw_fetch(U)
     check_redirect(U, final)
     cm = re.search(r"data-href='[^']*?cid=(mc-[0-9a-f]+)'", raw) or \
-         re.search(r'name="cid"\s+value="(mc-[0-9a-f]+)"', raw)
+         re.search(r'name="cid"\s+value="(mc-[0-9a-f]+)"', raw) or \
+         re.search(r'''(?:data-href|href)=["'][^"']*?cid=(mc-[0-9a-f]+)''', raw)
     if not cm:
         raise RuntimeError("MyCalendar-cid nicht gefunden (Layout geändert?)")
     cid = cm.group(1)
