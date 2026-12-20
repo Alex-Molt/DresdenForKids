@@ -347,9 +347,11 @@ def p_tjg(src):
     # Freiraum-Treff + Pädagog*innen-Stammtisch/Atelier (Fortbildung)
     # + nicht für 5–10 J.: Fabian (Berlin 1930, Erwachsenenstück),
     #   Blurred Lines (Jugendstück, Teenager-Party – zu alt für 5/10 J.),
-    #   hildensaga (Nibelungen-Metadrama, Abend 17/18h – zu ernst/zu alt).
-    #   LLM-Kindfilter-Entscheidung 24.11.2026.
-    EXCLUDE = ("freiraum", "pädagog", "stammtisch", "fabian", "blurred lines", "hildensaga")
+    #   hildensaga (Nibelungen-Metadrama, Abend 17/18h – zu ernst/zu alt),
+    #   Sein Reich (Jugendroman über Reichsbürger-Szene, ab ~14 J.,
+    #   15-Jähriger-Protagonist – zu alt/zu schwer für 5 & 10 J.).
+    #   LLM-Kindfilter-Entscheidung 24.11.2026 / 20.12.2026.
+    EXCLUDE = ("freiraum", "pädagog", "stammtisch", "fabian", "blurred lines", "hildensaga", "sein reich")
     items = []
     for page in range(0, 6):
         data = json.loads(raw_fetch(f"https://www.tjg-dresden.de/api/events?page={page}&limit=50")[0])
