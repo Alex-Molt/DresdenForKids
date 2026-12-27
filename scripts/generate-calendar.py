@@ -622,6 +622,41 @@ def p_codeweek(src):
     return events
 
 
+# ============================ BIBO (Städtische Bibliotheken) ============================
+
+def p_bibo(src):
+    """Städtische Bibliotheken Dresden – Kinderveranstaltungen.
+    Liste: a.event_link > time[datetime=ISO] + span.title im Format
+    'Standort: Titel'. Das Standort-Präfix wird Venue. Uhrzeit aus dem
+    ISO-Datetime, keine Detail-Fetches nötig."""
+    U = src["url"]
+    raw, _final = raw_fetch(U)
+    events, seen = [], set()
+    for mh in re.finditer(r'<a class="event_link" href="([^"]+)">\s*<div class="content_text">\s*'
+                          r'<time class="date" datetime="([^"]+)">[^<]*</time>\s*'
+                          r'<span class="title">([^<]+)</span>', raw):
+        href, iso, title = mh.group(1), mh.group(2), h.unescape(mh.group(3)).strip()
+        d = iso[:10]
+        if not in_window(d):
+            continue
+        tm = re.search(r"T(\d{2}:\d{2})", iso)
+        t = tm.group(1) if tm else "–"
+        venue = "Städtische Bibliotheken Dresden"
+        if ":" in title:
+            head, rest = title.split(":", 1)
+            if 4 <= len(head) <= 40 and not head.endswith((".", "!")):
+                venue, title = head.strip(), rest.strip()
+        url = href if href.startswith("http") else "https://www.bibo-dresden.de" + href
+        key = (d, t, title.lower(), venue.lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        events.append(mk(d, t, title, venue, "frei",
+                         "Kostenfreie Veranstaltung der Städtischen Bibliotheken Dresden",
+                         url, "bibo"))
+    return events
+
+
 PARSE_FNS = {
     "kinolino": p_kinolino,
     "muehle": p_muehle,
@@ -634,6 +669,7 @@ PARSE_FNS = {
     "schloesserland-accordion": p_schl_acc,
     "verkehrsmuseum": p_verkehrsmuseum,
     "codeweek": p_codeweek,
+    "bibo": p_bibo,
 }
 
 
