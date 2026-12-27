@@ -794,14 +794,31 @@ def main():
         all_events += extra
 
     # Dedupe mit Vorrang für manuelle Events (calendar-extra):
-    # Gleiche (d, t, title, venue) → das manuelle Event gewinnt (reichere Daten).
+    # (d, t, title, venue) ODER (d, t, venue) → das manuelle Event gewinnt
+    # (reichere Daten). Die Venue-Variante fängt bibo-Dublette ab: der
+    # Live-Parser liefert "Bibliothek Gorbitz" + Kurz-Titel, das extra-Event
+    # "bibo · Bibliothek Gorbitz" + Detail-Titel mit anderer Zeit-Formatierung.
+    def _venue_norm(v):
+        return re.sub(r"\s+", " ", v.lower()).replace("bibo ·", "").replace("im kulturpalast", "").strip()
     for e in extra:
         e["_extra"] = True
     all_events.sort(key=lambda e: 0 if e.get("_extra") else 1)  # extra zuerst
-    seen, out = set(), []
+    seen, bibo_kept, out = set(), [], []
     for e in all_events:
         k = (e["d"], e["t"], e["title"].lower(), e["venue"].lower())
-        if k in seen:
+        dup = k in seen
+        if not dup and e.get("cat") == "bibo":
+            # bibo-Dublette: gleicher Tag + Startzeit + Venue (Containment,
+            # z. B. 'Zentralbibliothek' ⊂ 'Zentralbibliothek im Kulturpalast';
+            # extra gewinnt, weil es zuerst geprüft wird → kürzere Venue zuerst)
+            vn, t5, d = _venue_norm(e["venue"]), e["t"][:5], e["d"]
+            for (od, ot5, ovn) in bibo_kept:
+                if od == d and ot5 == t5 and (vn in ovn or ovn in vn):
+                    dup = True
+                    break
+            if not dup:
+                bibo_kept.append((d, t5, vn))
+        if dup:
             continue
         seen.add(k)
         out.append(e)
